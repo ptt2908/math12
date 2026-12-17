@@ -1,0 +1,9 @@
+{
+  "name": "math12",
+  "version": "1.1.0",
+  "description": "Math 12 class website: question bank, exam builder, online tests with automatic grading (Vietnamese / English)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "private": true
+}

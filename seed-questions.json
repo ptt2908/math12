@@ -1,0 +1,455 @@
+[
+ {
+  "type": "mcq",
+  "chapter": 1,
+  "level": "NB",
+  "lesson": "Tính đơn điệu",
+  "content": "Hàm số $y = x^3 - 3x + 2$ đồng biến trên khoảng nào dưới đây?",
+  "options": [
+   "$(-1;1)$",
+   "$(1;+\\infty)$",
+   "$(-\\infty;1)$",
+   "$(0;2)$"
+  ],
+  "correct": 1,
+  "solution": "$y' = 3x^2 - 3 > 0 \\Leftrightarrow x < -1$ hoặc $x > 1$. Vậy hàm số đồng biến trên $(1;+\\infty)$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 1,
+  "level": "TH",
+  "lesson": "Cực trị",
+  "content": "Giá trị cực đại của hàm số $y = x^3 - 3x + 2$ bằng",
+  "options": [
+   "$0$",
+   "$1$",
+   "$4$",
+   "$-1$"
+  ],
+  "correct": 2,
+  "solution": "$y' = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. $y'$ đổi dấu từ $+$ sang $-$ khi qua $x=-1$ nên $y_{\\text{CĐ}} = y(-1) = 4$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 1,
+  "level": "NB",
+  "lesson": "Đường tiệm cận",
+  "content": "Đường tiệm cận đứng của đồ thị hàm số $y = \\dfrac{2x+1}{x-1}$ là",
+  "options": [
+   "$x = 1$",
+   "$x = -1$",
+   "$y = 2$",
+   "$x = 2$"
+  ],
+  "correct": 0,
+  "solution": "$\\lim\\limits_{x \\to 1^+} \\dfrac{2x+1}{x-1} = +\\infty$ nên $x = 1$ là tiệm cận đứng.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 1,
+  "level": "TH",
+  "lesson": "GTLN, GTNN",
+  "content": "Giá trị lớn nhất của hàm số $f(x) = x^4 - 2x^2 + 3$ trên đoạn $[0;2]$ bằng",
+  "options": [
+   "$3$",
+   "$2$",
+   "$11$",
+   "$9$"
+  ],
+  "correct": 2,
+  "solution": "$f'(x) = 4x^3 - 4x = 0 \\Leftrightarrow x \\in \\{0; 1\\}$ (trên $[0;2]$). $f(0)=3,\\ f(1)=2,\\ f(2)=11$. Vậy $\\max\\limits_{[0;2]} f(x) = 11$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "tf",
+  "chapter": 1,
+  "level": "TH",
+  "lesson": "Khảo sát hàm số",
+  "content": "Cho hàm số $y = x^3 - 3x^2 + 1$.",
+  "statements": [
+   "Đạo hàm $y' = 3x^2 - 6x$.",
+   "Hàm số nghịch biến trên khoảng $(0;2)$.",
+   "Giá trị cực tiểu của hàm số bằng $1$.",
+   "Đồ thị hàm số cắt trục tung tại điểm $(0;1)$."
+  ],
+  "tfAnswers": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "solution": "a) Đúng. b) $y' < 0 \\Leftrightarrow 0 < x < 2$: Đúng. c) $y_{\\text{CT}} = y(2) = -3$: Sai. d) $x = 0 \\Rightarrow y = 1$: Đúng.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "short",
+  "chapter": 1,
+  "level": "VD",
+  "lesson": "Bài toán thực tế",
+  "content": "Từ một tấm nhôm hình vuông cạnh $12$ cm, người ta cắt ở bốn góc bốn hình vuông bằng nhau cạnh $x$ cm rồi gập lại thành một cái hộp không nắp. Thể tích lớn nhất của hộp bằng bao nhiêu cm³?",
+  "shortAnswer": "128",
+  "solution": "$V(x) = x(12-2x)^2$ với $0 < x < 6$. $V'(x) = (12-2x)(12-6x) = 0 \\Leftrightarrow x = 2$. $V_{\\max} = V(2) = 2 \\cdot 8^2 = 128$ cm³.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 2,
+  "level": "NB",
+  "lesson": "Biểu thức tọa độ",
+  "content": "Trong không gian $Oxyz$, cho $\\vec a = (1;-2;3)$ và $\\vec b = (2;1;0)$. Tọa độ của vectơ $\\vec a + \\vec b$ là",
+  "options": [
+   "$(-1;-3;3)$",
+   "$(3;-3;3)$",
+   "$(2;-2;0)$",
+   "$(3;-1;3)$"
+  ],
+  "correct": 3,
+  "solution": "$\\vec a + \\vec b = (1+2;\\,-2+1;\\,3+0) = (3;-1;3)$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 2,
+  "level": "TH",
+  "lesson": "Tích vô hướng",
+  "content": "Trong không gian $Oxyz$, cho $\\vec a = (1;2;-1)$ và $\\vec b = (3;-1;2)$. Tích vô hướng $\\vec a \\cdot \\vec b$ bằng",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$3$",
+   "$5$"
+  ],
+  "correct": 0,
+  "solution": "$\\vec a \\cdot \\vec b = 1\\cdot 3 + 2\\cdot(-1) + (-1)\\cdot 2 = -1$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 2,
+  "level": "NB",
+  "lesson": "Hệ trục tọa độ",
+  "content": "Trong không gian $Oxyz$, cho $A(1;2;3)$ và $B(3;0;-1)$. Tọa độ trung điểm của đoạn $AB$ là",
+  "options": [
+   "$(4;2;2)$",
+   "$(2;1;1)$",
+   "$(1;-1;-2)$",
+   "$(2;2;1)$"
+  ],
+  "correct": 1,
+  "solution": "$I\\left(\\dfrac{1+3}{2};\\dfrac{2+0}{2};\\dfrac{3-1}{2}\\right) = (2;1;1)$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "short",
+  "chapter": 2,
+  "level": "TH",
+  "lesson": "Biểu thức tọa độ",
+  "content": "Trong không gian $Oxyz$, cho $A(1;0;2)$ và $B(3;2;3)$. Tính độ dài đoạn thẳng $AB$.",
+  "shortAnswer": "3",
+  "solution": "$AB = \\sqrt{2^2 + 2^2 + 1^2} = \\sqrt 9 = 3$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 3,
+  "level": "NB",
+  "lesson": "Khoảng biến thiên",
+  "content": "Cho mẫu số liệu ghép nhóm có các nhóm $[10;15),\\ [15;20),\\ [20;25),\\ [25;30)$. Khoảng biến thiên của mẫu số liệu là",
+  "options": [
+   "$5$",
+   "$15$",
+   "$20$",
+   "$25$"
+  ],
+  "correct": 2,
+  "solution": "$R = 30 - 10 = 20$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 3,
+  "level": "TH",
+  "lesson": "Phương sai, độ lệch chuẩn",
+  "content": "Một mẫu số liệu ghép nhóm có phương sai $s^2 = 16$. Độ lệch chuẩn của mẫu số liệu là",
+  "options": [
+   "$4$",
+   "$8$",
+   "$16$",
+   "$256$"
+  ],
+  "correct": 0,
+  "solution": "$s = \\sqrt{16} = 4$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "tf",
+  "chapter": 3,
+  "level": "VD",
+  "lesson": "Phương sai, độ lệch chuẩn",
+  "content": "Thời gian tự học (phút) của $20$ học sinh được cho trong bảng:\n\n| Thời gian | $[0;10)$ | $[10;20)$ | $[20;30)$ |\n|---|---|---|---|\n| Số học sinh | $5$ | $10$ | $5$ |",
+  "statements": [
+   "Khoảng biến thiên của mẫu số liệu là $30$.",
+   "Số trung bình của mẫu số liệu là $15$.",
+   "Phương sai của mẫu số liệu là $25$.",
+   "Độ lệch chuẩn của mẫu số liệu lớn hơn $8$."
+  ],
+  "tfAnswers": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "solution": "Giá trị đại diện: $5; 15; 25$. $\\bar x = \\dfrac{5\\cdot5 + 15\\cdot10 + 25\\cdot5}{20} = 15$. $s^2 = \\dfrac{5\\cdot25 + 10\\cdot225 + 5\\cdot625}{20} - 15^2 = 275 - 225 = 50$, $s = \\sqrt{50} \\approx 7{,}07$. Vậy a) Đúng, b) Đúng, c) Sai, d) Sai.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "short",
+  "chapter": 3,
+  "level": "NB",
+  "lesson": "Phương sai, độ lệch chuẩn",
+  "content": "Một mẫu số liệu ghép nhóm có phương sai bằng $2{,}25$. Độ lệch chuẩn của mẫu số liệu bằng bao nhiêu?",
+  "shortAnswer": "1,5",
+  "solution": "$s = \\sqrt{2{,}25} = 1{,}5$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 4,
+  "level": "NB",
+  "lesson": "Nguyên hàm",
+  "content": "Họ nguyên hàm của hàm số $f(x) = 3x^2$ là",
+  "options": [
+   "$6x + C$",
+   "$x^3 + C$",
+   "$3x^3 + C$",
+   "$\\dfrac{x^3}{3} + C$"
+  ],
+  "correct": 1,
+  "solution": "$\\displaystyle\\int 3x^2\\,dx = x^3 + C$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 4,
+  "level": "NB",
+  "lesson": "Tích phân",
+  "content": "Tích phân $\\displaystyle\\int_0^1 2x\\,dx$ bằng",
+  "options": [
+   "$1$",
+   "$2$",
+   "$\\dfrac12$",
+   "$0$"
+  ],
+  "correct": 0,
+  "solution": "$\\displaystyle\\int_0^1 2x\\,dx = x^2\\Big|_0^1 = 1$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 4,
+  "level": "TH",
+  "lesson": "Tích phân",
+  "content": "Biết $\\displaystyle\\int_1^3 f(x)\\,dx = 5$ và $\\displaystyle\\int_1^3 g(x)\\,dx = 2$. Giá trị của $\\displaystyle\\int_1^3 [2f(x) - g(x)]\\,dx$ bằng",
+  "options": [
+   "$3$",
+   "$7$",
+   "$8$",
+   "$12$"
+  ],
+  "correct": 2,
+  "solution": "$\\displaystyle\\int_1^3 [2f(x) - g(x)]\\,dx = 2\\cdot 5 - 2 = 8$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 4,
+  "level": "TH",
+  "lesson": "Ứng dụng tích phân",
+  "content": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^2$, trục hoành và hai đường thẳng $x = 0,\\ x = 3$ bằng",
+  "options": [
+   "$3$",
+   "$9$",
+   "$27$",
+   "$6$"
+  ],
+  "correct": 1,
+  "solution": "$S = \\displaystyle\\int_0^3 x^2\\,dx = \\dfrac{x^3}{3}\\Big|_0^3 = 9$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "tf",
+  "chapter": 4,
+  "level": "TH",
+  "lesson": "Nguyên hàm, tích phân",
+  "content": "Cho hàm số $f(x) = 2x + 1$.",
+  "statements": [
+   "Hàm số $F(x) = x^2 + x$ là một nguyên hàm của $f(x)$.",
+   "$\\displaystyle\\int_0^2 f(x)\\,dx = 6$.",
+   "Nếu $F(x)$ là nguyên hàm của $f(x)$ thỏa mãn $F(0) = 1$ thì $F(1) = 2$.",
+   "Diện tích hình phẳng giới hạn bởi đồ thị $y = f(x)$, trục hoành, $x = 0$ và $x = 1$ bằng $2$."
+  ],
+  "tfAnswers": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "solution": "a) $(x^2+x)' = 2x+1$: Đúng. b) $(x^2+x)\\Big|_0^2 = 6$: Đúng. c) $F(x) = x^2 + x + 1 \\Rightarrow F(1) = 3$: Sai. d) $f(x) > 0$ trên $[0;1]$, $S = \\displaystyle\\int_0^1 (2x+1)\\,dx = 2$: Đúng.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "short",
+  "chapter": 4,
+  "level": "VD",
+  "lesson": "Ứng dụng tích phân",
+  "content": "Một vật chuyển động với vận tốc $v(t) = 3t^2 + 2t$ (m/s), $t$ tính bằng giây. Quãng đường vật đi được trong $2$ giây đầu tiên là bao nhiêu mét?",
+  "shortAnswer": "12",
+  "solution": "$s = \\displaystyle\\int_0^2 (3t^2 + 2t)\\,dt = (t^3 + t^2)\\Big|_0^2 = 12$ m.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 5,
+  "level": "NB",
+  "lesson": "Phương trình mặt phẳng",
+  "content": "Trong không gian $Oxyz$, mặt phẳng $(P): 2x - y + 3z - 1 = 0$ có một vectơ pháp tuyến là",
+  "options": [
+   "$\\vec n = (2;1;3)$",
+   "$\\vec n = (2;-1;3)$",
+   "$\\vec n = (-1;3;-1)$",
+   "$\\vec n = (2;-1;-1)$"
+  ],
+  "correct": 1,
+  "solution": "Mặt phẳng $ax + by + cz + d = 0$ có vectơ pháp tuyến $\\vec n = (a;b;c) = (2;-1;3)$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 5,
+  "level": "TH",
+  "lesson": "Phương trình mặt cầu",
+  "content": "Trong không gian $Oxyz$, mặt cầu $(S): (x-1)^2 + (y+2)^2 + z^2 = 9$ có tâm $I$ và bán kính $R$ là",
+  "options": [
+   "$I(-1;2;0),\\ R = 3$",
+   "$I(1;-2;0),\\ R = 9$",
+   "$I(1;-2;0),\\ R = 3$",
+   "$I(-1;2;0),\\ R = 9$"
+  ],
+  "correct": 2,
+  "solution": "Tâm $I(1;-2;0)$, bán kính $R = \\sqrt 9 = 3$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 5,
+  "level": "TH",
+  "lesson": "Khoảng cách",
+  "content": "Trong không gian $Oxyz$, khoảng cách từ điểm $M(1;2;3)$ đến mặt phẳng $(P): 2x + 2y - z + 3 = 0$ bằng",
+  "options": [
+   "$2$",
+   "$6$",
+   "$\\dfrac43$",
+   "$3$"
+  ],
+  "correct": 0,
+  "solution": "$d = \\dfrac{|2 + 4 - 3 + 3|}{\\sqrt{4 + 4 + 1}} = \\dfrac{6}{3} = 2$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "tf",
+  "chapter": 5,
+  "level": "TH",
+  "lesson": "Phương trình đường thẳng",
+  "content": "Trong không gian $Oxyz$, cho đường thẳng $d: \\begin{cases} x = 1 + t \\\\ y = 2 - t \\\\ z = 3 + 2t \\end{cases}$.",
+  "statements": [
+   "Đường thẳng $d$ đi qua điểm $M(1;2;3)$.",
+   "$\\vec u = (1;-1;2)$ là một vectơ chỉ phương của $d$.",
+   "Đường thẳng $d$ đi qua điểm $N(2;1;4)$.",
+   "Đường thẳng $d$ vuông góc với mặt phẳng $(Q): x - y + 2z + 5 = 0$."
+  ],
+  "tfAnswers": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "solution": "a) $t = 0$: Đúng. b) Đúng. c) $x = 2 \\Rightarrow t = 1 \\Rightarrow z = 5 \\ne 4$: Sai. d) $\\vec n_Q = (1;-1;2)$ cùng phương $\\vec u$: Đúng.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "short",
+  "chapter": 5,
+  "level": "VD",
+  "lesson": "Phương trình mặt phẳng",
+  "content": "Trong không gian $Oxyz$, mặt phẳng đi qua ba điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ có phương trình $ax + by + cz - 6 = 0$. Tính $a + b + c$.",
+  "shortAnswer": "11",
+  "solution": "Phương trình đoạn chắn: $\\dfrac x1 + \\dfrac y2 + \\dfrac z3 = 1 \\Leftrightarrow 6x + 3y + 2z - 6 = 0$. Vậy $a + b + c = 11$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 6,
+  "level": "NB",
+  "lesson": "Xác suất có điều kiện",
+  "content": "Cho hai biến cố $A$, $B$ với $P(A) = 0{,}5$; $P(B) = 0{,}4$; $P(A \\cap B) = 0{,}2$. Xác suất $P(A \\mid B)$ bằng",
+  "options": [
+   "$0{,}4$",
+   "$0{,}5$",
+   "$0{,}8$",
+   "$0{,}2$"
+  ],
+  "correct": 1,
+  "solution": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{0{,}2}{0{,}4} = 0{,}5$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "mcq",
+  "chapter": 6,
+  "level": "TH",
+  "lesson": "Xác suất có điều kiện",
+  "content": "Một hộp có $5$ viên bi đỏ và $3$ viên bi xanh. Lấy lần lượt $2$ viên bi, không hoàn lại. Biết lần thứ nhất lấy được bi đỏ, xác suất lần thứ hai lấy được bi đỏ là",
+  "options": [
+   "$\\dfrac58$",
+   "$\\dfrac12$",
+   "$\\dfrac{5}{14}$",
+   "$\\dfrac47$"
+  ],
+  "correct": 3,
+  "solution": "Sau lần thứ nhất, hộp còn $4$ bi đỏ trong $7$ bi. Xác suất cần tìm là $\\dfrac47$.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "tf",
+  "chapter": 6,
+  "level": "VD",
+  "lesson": "Công thức xác suất toàn phần, Bayes",
+  "content": "Một lớp học có $60\\%$ học sinh nữ. Tỉ lệ học sinh nữ đeo kính là $20\\%$, tỉ lệ học sinh nam đeo kính là $30\\%$. Chọn ngẫu nhiên một học sinh của lớp.",
+  "statements": [
+   "Xác suất chọn được học sinh nam là $0{,}4$.",
+   "Xác suất chọn được học sinh nữ và đeo kính là $0{,}12$.",
+   "Xác suất chọn được học sinh đeo kính là $0{,}25$.",
+   "Biết học sinh được chọn đeo kính, xác suất học sinh đó là nữ bằng $0{,}5$."
+  ],
+  "tfAnswers": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "solution": "a) $1 - 0{,}6 = 0{,}4$: Đúng. b) $0{,}6 \\cdot 0{,}2 = 0{,}12$: Đúng. c) $P(K) = 0{,}12 + 0{,}4\\cdot0{,}3 = 0{,}24$: Sai. d) $\\dfrac{0{,}12}{0{,}24} = 0{,}5$: Đúng.",
+  "tags": "mẫu"
+ },
+ {
+  "type": "short",
+  "chapter": 6,
+  "level": "VD",
+  "lesson": "Công thức Bayes",
+  "content": "Tỉ lệ người mắc một bệnh trong cộng đồng là $2\\%$. Một xét nghiệm cho kết quả dương tính với $95\\%$ người mắc bệnh và với $10\\%$ người không mắc bệnh. Một người xét nghiệm có kết quả dương tính. Xác suất người đó thực sự mắc bệnh là bao nhiêu? (làm tròn đến hàng phần trăm)",
+  "shortAnswer": "0,16",
+  "solution": "$P(D) = 0{,}02\\cdot0{,}95 + 0{,}98\\cdot0{,}1 = 0{,}117$. $P(B \\mid D) = \\dfrac{0{,}019}{0{,}117} \\approx 0{,}16$.",
+  "tags": "mẫu"
+ }
+]
